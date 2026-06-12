@@ -1,112 +1,34 @@
-# Hi there 👋, I'm Tanushree Parkhi
+# Hi 👋, I'm Tanushree Parkhi
 
-### B.Tech CSE Student | Java Developer | DSA Enthusiast | AI & IoT Explorer
+### 💻 Java & DSA Enthusiast | 🤖 AI/ML Learner | 🌐 IoT Explorer
 
-Welcome to my GitHub profile! I'm a Computer Science Engineering student at G.H. Raisoni College of Engineering (GHRCE), Nagpur, passionate about software development, problem-solving, Artificial Intelligence, and IoT technologies.
+🎓 B.Tech CSE Student at G.H. Raisoni College of Engineering, Nagpur (2023–2027)
 
----
+* 🔭 Exploring AI, Machine Learning & IoT
+* 💻 Strong in Data Structures & Algorithms using Java
+* 🌱 Currently learning Deep Learning & Full-Stack Development
+* 📚 IEEE Published Research Co-Author
+* 🚀 Passionate about building technology that solves real-world problems
 
-## 🚀 About Me
+## 🛠️ Tech Stack
 
-* 🎓 B.Tech CSE Student (2023 – 2027)
-* 💻 Strong foundation in Data Structures & Algorithms using Java
-* 🧠 Interested in Artificial Intelligence, Machine Learning, Deep Learning, and IoT
-* 🌱 Continuously learning modern software development technologies
-* 📚 Passionate about solving real-world problems through technology
-* 🔬 Research enthusiast with IEEE publication experience
-* 🤝 Open to internships, collaborations, and innovative projects
+**Languages:** Java • Python • C++ • JavaScript
 
----
+**Core Skills:** DSA • OOP • Problem Solving • Machine Learning • Deep Learning
 
-## 🛠️ Technical Skills
+**Tools:** Git • GitHub • VS Code • Jupyter Notebook
 
-### Programming Languages
+## 📌 Featured Projects
 
-* Java
-* Python
-* C++
-* JavaScript
-* HTML5
-* CSS3
+🧠 **Brain Tumor Detection**
+CNN-based Deep Learning model for MRI image classification.
 
-### Core Computer Science
-
-* Data Structures & Algorithms (Java)
-* Object-Oriented Programming (OOP)
-* Problem Solving
-* Database Fundamentals
-
-### AI & Data Science
-
-* Machine Learning
-* Deep Learning
-* Computer Vision
-* Neural Networks
-* CNN Models
-
-### Tools & Technologies
-
-* Git & GitHub
-* VS Code
-* Jupyter Notebook
-* OpenAI API
-* REST APIs
-
----
-
-## 📂 Featured Projects
-
-### 🧠 Brain Tumor Detection
-
-Deep Learning project utilizing CNN architecture to classify MRI brain scans and detect tumors.
-
-**Tech Stack:** Python, CNN, TensorFlow, Keras, Jupyter Notebook
-
-### 🤖 ChatGPT Clone
-
-AI-powered conversational application built using OpenAI APIs and modern web technologies.
-
-**Tech Stack:** HTML, CSS, JavaScript, OpenAI API
-
----
-
-## 📖 Research Publication
-
-### Innovative Home Security Systems: A Comparative Analysis of IoT-Driven Solutions
-
-Co-author of an IEEE-published research paper exploring modern IoT-enabled home security systems and their effectiveness in smart environments.
-
----
-
-## 🎯 Current Focus
-
-* Mastering Advanced DSA in Java
-* Building AI & Machine Learning Projects
-* Exploring Generative AI Applications
-* Contributing to Open Source
-* Developing Real-World Software Solutions
-
----
-
-## 📊 GitHub Goals 2026
-
-* Build 5+ Original Projects
-* Improve Open Source Contributions
-* Strengthen Competitive Programming Skills
-* Expand AI/ML Portfolio
-* Grow as a Software Engineer
-
----
+🤖 **ChatGPT Clone**
+AI-powered conversational web application using OpenAI APIs.
 
 ## 🌐 Connect With Me
 
 * LinkedIn: https://www.linkedin.com/in/tanushreeparkhi/
 * GitHub: https://github.com/TANUSHREE0071
 
----
-
-### ✨ Motto
-
-"Every expert was once a beginner who refused to give up."
-
-⭐ Thanks for visiting my profile!
+> *"Learning, Building, and Growing Every Day."* ✨
